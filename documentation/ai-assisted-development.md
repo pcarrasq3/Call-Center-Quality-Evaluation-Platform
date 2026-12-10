@@ -19,9 +19,9 @@ This repository does not claim that the platform uses artificial intelligence in
 | Requirements Engineering | Defined the functional requirements and the scope, including one instrument for both call types, automatic evaluator capture, closed catalogs and vendor follow-up |
 | Functional Solution Design | Selected the critical criteria; approved and adapted the four-category error model; set the target thresholds of the report; specified the layout of the quality dashboard page |
 | AI-Assisted Development Oversight | Directed the agent step by step, approved or rejected its proposals, asked for changes and decided when each part was ready |
-| Quality Assurance | Reviewed the agent's findings and validated results against the source data; decided how test records were handled; coordinated UAT |
+| Quality Assurance | Reviewed the agent's findings and validated results against the source data; decided how test records were handled; initiated UAT with the supervisors |
 | Business Intelligence | Defined the questions the report had to answer and completed the final visual design of the main page in Power BI Desktop |
-| Adoption | Managed access and licensing for the supervisors and sent the UAT instructions |
+| Adoption | Managed access and licensing for the supervisors and requested the UAT instructions and the tutorial |
 
 ### Executed by the AI agent under the author's direction
 
