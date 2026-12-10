@@ -1,0 +1,39 @@
+# This repository must never contain production artifacts from the organization.
+# These patterns block the most likely ones from being committed by mistake.
+
+# Power Apps exports and packages
+*.msapp
+*.zip
+
+# Power BI files and project caches
+*.pbix
+*.pbit
+*.pbip
+.pbi/
+*.SemanticModel/
+*.Report/
+localSettings.json
+cache.abf
+
+# Office documents (guides, spreadsheets and exports stay outside the repository)
+*.docx
+*.xlsx
+*.xlsm
+*.csv
+!data/synthetic-evaluations.csv
+
+# Media (tutorials, recordings, screenshots of the production system)
+*.mp4
+*.mov
+*.wav
+*.mp3
+screenshots/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Operating system
+.DS_Store
+Thumbs.db
