@@ -111,8 +111,8 @@ No performance figures from the organization are published in this repository.
 | Requirements Engineering | Defined the functional requirements: one instrument for both call types, automatic evaluator identification, closed catalogs and vendor follow-up |
 | Functional Solution Design | Selected the critical criteria, approved and adapted the four-category error model, defined target thresholds for the report and specified the layout of the main report page |
 | AI-Assisted Development Oversight | Directed the AI agent, approved or rejected its proposals and requested corrections throughout the build |
-| Quality Assurance | Validated the agent's results against the source data, including the reconciliation of the historical migration, and coordinated UAT with the supervisors |
-| Business Intelligence | Defined what the report had to answer, reviewed the control figures and completed the final visual design in Power BI Desktop |
+| Quality Assurance | Validated the agent's results against the source data, decided how test records were handled and initiated UAT with the supervisors |
+| Business Intelligence | Defined what the report had to answer, set its target thresholds and completed the final visual design in Power BI Desktop |
 
 **Executed by the AI agent under my direction:** exploratory analysis of the historical data, creation of the SharePoint lists and the app, Power Fx formulas, conversion and load of the historical evaluations, the Power BI semantic model and DAX measures, report pages, and drafts of the evaluation guide, emails and tutorial.
 
